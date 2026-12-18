@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "name": "Dog without water, Rua das Flores",
+      "kind": "neglect",
+      "level": 5,
+      "status": "to_report",
+      "evidence": 3
+    },
+    {
+      "name": "Abandoned cat colony, market",
+      "kind": "abandonment",
+      "level": 4,
+      "status": "reported",
+      "evidence": 5
+    },
+    {
+      "name": "Caged wild bird for sale",
+      "kind": "wildlife",
+      "level": 4,
+      "status": "to_report",
+      "evidence": 2
+    },
+    {
+      "name": "Horse cart overload",
+      "kind": "cruelty",
+      "level": 3,
+      "status": "reported",
+      "evidence": 1
+    },
+    {
+      "name": "Stray dog sterilization drive",
+      "kind": "domestic",
+      "level": 2,
+      "status": "resolved",
+      "evidence": 4
+    },
+    {
+      "name": "Kennel hygiene complaint",
+      "kind": "neglect",
+      "level": 3,
+      "status": "reported",
+      "evidence": 0
+    }
+  ]
+}
